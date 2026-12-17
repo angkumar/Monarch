@@ -1,0 +1,29 @@
+index=0
+codec_name=h264
+profile=High
+codec_type=video
+width=1080
+height=1920
+pix_fmt=yuv420p
+color_range=tv
+color_space=bt709
+color_transfer=bt709
+color_primaries=bt709
+r_frame_rate=60/1
+bit_rate=2866247
+nb_frames=900
+index=1
+codec_name=aac
+profile=LC
+codec_type=audio
+sample_rate=48000
+channels=2
+r_frame_rate=0/0
+bit_rate=317368
+nb_frames=706
+duration=15.019000
+size=5996232
+bit_rate=3193944
+    I:         -14.4 LUFS
+    LRA:         1.8 LU
+    Peak:       -1.0 dBFS

@@ -1,0 +1,27 @@
+{
+  "name": "monarch-commercial",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MONARCH cinematic product launch film — Remotion production",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts MonarchFilm out/monarch-commercial.mp4",
+    "render:social": "remotion render src/index.ts MonarchSocial out/monarch-social-15s.mp4",
+    "still:thumbnail": "remotion still src/index.ts MonarchThumbnail out/monarch-thumbnail.png",
+    "typecheck": "tsc --noEmit",
+    "audio": "node scripts/generate_audio.mjs && node scripts/master_audio.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.550",
+    "@remotion/fonts": "^4.0.550",
+    "@remotion/media-utils": "^4.0.550",
+    "@remotion/paths": "^4.0.550",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.2.2",
+    "playwright-core": "^1.56.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "^4.0.550",
+    "typescript": "^5.9.3"
+  }
+}

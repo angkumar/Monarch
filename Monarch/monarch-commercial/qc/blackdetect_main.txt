@@ -1,0 +1,3 @@
+[Parsed_blackdetect_0 @ 0x78c5065bc0] black_start:15.883333 black_end:16 black_duration:0.116667
+[Parsed_blackdetect_0 @ 0x78c5065bc0] black_start:53.883333 black_end:54 black_duration:0.116667
+[Parsed_blackdetect_0 @ 0x78c5065bc0] black_start:64.166667 black_end:64.983333 black_duration:0.816667

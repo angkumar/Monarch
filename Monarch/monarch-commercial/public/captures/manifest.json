@@ -1,0 +1,180 @@
+{
+  "overview-top": {
+    "file": "captures/overview-top.png"
+  },
+  "overview-mid": {
+    "file": "captures/overview-mid.png"
+  },
+  "overview-low": {
+    "file": "captures/overview-low.png"
+  },
+  "overview-statement": {
+    "file": "captures/overview-statement.png",
+    "box": {
+      "x": 392,
+      "y": 238.953125,
+      "width": 1376,
+      "height": 222.5
+    }
+  },
+  "overview-cash": {
+    "file": "captures/overview-cash.png",
+    "box": {
+      "x": 392,
+      "y": 485.453125,
+      "width": 824.234375,
+      "height": 554.734375
+    }
+  },
+  "overview-decision": {
+    "file": "captures/overview-decision.png",
+    "box": {
+      "x": 1236.234375,
+      "y": 485.453125,
+      "width": 531.765625,
+      "height": 554.734375
+    }
+  },
+  "overview-full": {
+    "file": "captures/overview-full.png",
+    "fullPage": true
+  },
+  "invoices-top": {
+    "file": "captures/invoices-top.png"
+  },
+  "invoices-rows": {
+    "file": "captures/invoices-rows.png"
+  },
+  "invoices-table": {
+    "file": "captures/invoices-table.png",
+    "box": {
+      "x": 392,
+      "y": -1.296875,
+      "width": 1376,
+      "height": 2646.421875
+    }
+  },
+  "invoices-vendor": {
+    "file": "captures/invoices-vendor.png"
+  },
+  "invoice-af2204-top": {
+    "file": "captures/invoice-af2204-top.png"
+  },
+  "invoice-af2204-mid": {
+    "file": "captures/invoice-af2204-mid.png"
+  },
+  "invoice-af2204-low": {
+    "file": "captures/invoice-af2204-low.png"
+  },
+  "invoice-af2204-reconciliation": {
+    "file": "captures/invoice-af2204-reconciliation.png",
+    "box": {
+      "x": 392,
+      "y": 928.109375,
+      "width": 836.921875,
+      "height": 153.078125
+    }
+  },
+  "invoice-af2204-full": {
+    "file": "captures/invoice-af2204-full.png",
+    "fullPage": true
+  },
+  "audit-top": {
+    "file": "captures/audit-top.png"
+  },
+  "audit-list": {
+    "file": "captures/audit-list.png"
+  },
+  "audit-review": {
+    "file": "captures/audit-review.png",
+    "box": {
+      "x": 392,
+      "y": 261.34375,
+      "width": 1376,
+      "height": 170.390625
+    }
+  },
+  "audit-full": {
+    "file": "captures/audit-full.png",
+    "fullPage": true
+  },
+  "audit-finding-af2204": {
+    "file": "captures/audit-finding-af2204.png"
+  },
+  "audit-finding-af2204-sheet": {
+    "file": "captures/audit-finding-af2204-sheet.png",
+    "box": {
+      "x": 1240,
+      "y": 0,
+      "width": 680,
+      "height": 1080
+    }
+  },
+  "audit-finding-af2204-lower": {
+    "file": "captures/audit-finding-af2204-lower.png"
+  },
+  "audit-finding-bh1026": {
+    "file": "captures/audit-finding-bh1026.png"
+  },
+  "expenses-top": {
+    "file": "captures/expenses-top.png"
+  },
+  "expenses-mid": {
+    "file": "captures/expenses-mid.png"
+  },
+  "expenses-low": {
+    "file": "captures/expenses-low.png"
+  },
+  "expenses-categories": {
+    "file": "captures/expenses-categories.png",
+    "box": {
+      "x": 1236.234375,
+      "y": 407.234375,
+      "width": 531.765625,
+      "height": 493.34375
+    }
+  },
+  "expenses-full": {
+    "file": "captures/expenses-full.png",
+    "fullPage": true
+  },
+  "revenue-top": {
+    "file": "captures/revenue-top.png"
+  },
+  "revenue-ledger": {
+    "file": "captures/revenue-ledger.png"
+  },
+  "reports-top": {
+    "file": "captures/reports-top.png"
+  },
+  "reports-categories": {
+    "file": "captures/reports-categories.png"
+  },
+  "inventory-top": {
+    "file": "captures/inventory-top.png"
+  },
+  "assistant-empty": {
+    "file": "captures/assistant-empty.png"
+  },
+  "assistant-answer": {
+    "file": "captures/assistant-answer.png"
+  },
+  "assistant-answer-top": {
+    "file": "captures/assistant-answer-top.png"
+  },
+  "overview-top-dark": {
+    "file": "captures/overview-top-dark.png"
+  },
+  "overview-statement-dark": {
+    "file": "captures/overview-statement-dark.png",
+    "box": {
+      "x": 392,
+      "y": 238.953125,
+      "width": 1376,
+      "height": 222.5
+    }
+  },
+  "audit-finding-af2204-dark": {
+    "file": "captures/audit-finding-af2204-dark.png"
+  }
+}
